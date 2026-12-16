@@ -28,7 +28,7 @@ import {
 // CONFIGURATION
 // ------------------------------------------
 
-const API_URL = 'http://localhost:8080/api/venues'
+const API_URL = `${import.meta.env.VITE_API_URL || 'http://localhost:8080/api'}/venues`
 
 const CAMPUS_NAME =
   'Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu, India'
